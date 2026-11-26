@@ -1,0 +1,8 @@
+{
+  "name": "sukaregang-discovery",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs'); fs.mkdirSync('dist',{recursive:true}); fs.copyFileSync('index.html','dist/index.html'); if(fs.existsSync('logo.png')) fs.copyFileSync('logo.png','dist/logo.png'); if(fs.existsSync('gerbang-sukaregang.jpg')) fs.copyFileSync('gerbang-sukaregang.jpg','dist/gerbang-sukaregang.jpg'); console.log('Build completed successfully!');\""
+  }
+}
